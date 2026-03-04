@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# Environment variables - KABHI PUSH MAT KARNA!
+.env
+.env.local
+.env.production
+.env.*
+
+# Docker
+.dockerignore
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+
+# AWS
+trust-policy.json
+task-def.json
+
+# Build
+dist/
+build/
+
