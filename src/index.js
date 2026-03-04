@@ -54,5 +54,5 @@ app.get('/health', (req, res) => {
 });
 
 app.listen(PORT, () => {
-  console.log(`✅ Todo API running on port ${PORT}`);
+  console.log(`🚀 Todo API v2 running on port ${PORT}`);
 });
